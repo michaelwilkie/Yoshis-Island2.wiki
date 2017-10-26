@@ -28,7 +28,7 @@ Tile class will implement walls with textures that may or may not be animated.
 Trigger class will be part of the logic of level design. More functionality like this will emerge throughout development.
 + Global Entity Vector
 
-One way to simplify the game loop and make the code more easy to read. This will handle rendering for any Entity instance which will be added when loading the level/game.
+One way to simplify the game loop and make the code more easy to read. This will handle rendering, collision, and physics for any Entity instance which will be added when loading the level/game.
 + Class decoupling
 
 There are a few design problems within the current code. For instance, the player used to have a frame counter that was defined in main instead of inside the player object. There are more things like this that I must address if the Global Entity Vector will work properly.
